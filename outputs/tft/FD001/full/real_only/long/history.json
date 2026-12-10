@@ -1,0 +1,82 @@
+{
+  "dataset_id": "FD001",
+  "branch": "long",
+  "variant": "real_only",
+  "smoke": false,
+  "config": {
+    "window_length": 30,
+    "n_features": 14,
+    "hidden_size": 32,
+    "heads": 4,
+    "dropout": 0.1,
+    "rul_cap": 125.0
+  },
+  "data": {
+    "dataset_id": "FD001",
+    "branch": "long",
+    "real_train": 9707,
+    "synthetic_train": 0,
+    "train_total": 9707,
+    "val_total": 3913,
+    "window_length": 30,
+    "n_features": 14
+  },
+  "best_epoch": 5,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.027181673380035028,
+      "val_loss": 0.02629728926564896,
+      "train_mae": 15.929299219071932,
+      "val_mae": 16.458977626895102,
+      "val_rmse": 20.270548704358376,
+      "train_samples": 9707,
+      "val_samples": 3913,
+      "seconds": 4.46
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.01941155715591841,
+      "val_loss": 0.016598126271303186,
+      "train_mae": 13.112569697155967,
+      "val_mae": 12.931731916467095,
+      "val_rmse": 16.104214448060244,
+      "train_samples": 9707,
+      "val_samples": 3913,
+      "seconds": 3.67
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.013066238429741422,
+      "val_loss": 0.0149050534306718,
+      "train_mae": 10.680716672075805,
+      "val_mae": 12.107540973884628,
+      "val_rmse": 15.260781757637677,
+      "train_samples": 9707,
+      "val_samples": 3913,
+      "seconds": 3.62
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.011868985809209849,
+      "val_loss": 0.016030279170593215,
+      "train_mae": 10.056740427257914,
+      "val_mae": 12.21584313244214,
+      "val_rmse": 15.826342345612234,
+      "train_samples": 9707,
+      "val_samples": 3913,
+      "seconds": 3.8
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.010842717430076235,
+      "val_loss": 0.011356960110678747,
+      "train_mae": 9.550505419132135,
+      "val_mae": 10.08908859689675,
+      "val_rmse": 13.32112989687269,
+      "train_samples": 9707,
+      "val_samples": 3913,
+      "seconds": 3.78
+    }
+  ]
+}

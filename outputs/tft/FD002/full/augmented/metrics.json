@@ -1,0 +1,2278 @@
+{
+  "dataset_id": "FD002",
+  "variant": "augmented",
+  "target": "capped RUL (0\u2013125 cycles)",
+  "fusion": {
+    "short_weight": 0.0519771834230514,
+    "long_weight": 0.9480228165769486,
+    "fitted_on": "validation Both branch only",
+    "validation_both_samples": 3601
+  },
+  "best_epochs": {
+    "short": 2,
+    "long": 5
+  },
+  "val": {
+    "short": {
+      "samples": 9148,
+      "mae": 13.985306040710062,
+      "rmse": 18.434432760307313,
+      "nasa_score": 86631.01321253259
+    },
+    "long": {
+      "samples": 9148,
+      "mae": 11.539546712444608,
+      "rmse": 15.830081376048033,
+      "nasa_score": 66116.35877478163
+    },
+    "average": {
+      "samples": 9148,
+      "mae": 12.344135018483383,
+      "rmse": 16.44991064279824,
+      "nasa_score": 64007.26222517261
+    },
+    "hybrid": {
+      "samples": 9148,
+      "mae": 12.31362622019814,
+      "rmse": 16.694313605989326,
+      "nasa_score": 67403.86413225111
+    },
+    "route_counts": {
+      "short": 2815,
+      "long": 2732,
+      "both": 3601
+    },
+    "hybrid_by_route": {
+      "short": {
+        "samples": 2815,
+        "mae": 14.985544408320534,
+        "rmse": 19.11068716772922,
+        "nasa_score": 23202.363102865496
+      },
+      "long": {
+        "samples": 2732,
+        "mae": 9.017152706316589,
+        "rmse": 13.557695085371085,
+        "nasa_score": 15092.978120176758
+      },
+      "both": {
+        "samples": 3601,
+        "mae": 12.72587724501343,
+        "rmse": 16.824287264616537,
+        "nasa_score": 29108.522909208856
+      }
+    }
+  },
+  "test": {
+    "short": {
+      "samples": 259,
+      "mae": 12.247070104459077,
+      "rmse": 16.10566942833471,
+      "nasa_score": 1308.849401934387
+    },
+    "long": {
+      "samples": 259,
+      "mae": 10.24927079447448,
+      "rmse": 13.818303843096313,
+      "nasa_score": 1106.941752323797
+    },
+    "average": {
+      "samples": 259,
+      "mae": 10.731649842501607,
+      "rmse": 14.272466355166053,
+      "nasa_score": 993.0253767606016
+    },
+    "hybrid": {
+      "samples": 259,
+      "mae": 10.838191656532436,
+      "rmse": 14.63940540546194,
+      "nasa_score": 1156.061778161976
+    },
+    "route_counts": {
+      "short": 65,
+      "long": 86,
+      "both": 108
+    },
+    "hybrid_by_route": {
+      "short": {
+        "samples": 65,
+        "mae": 15.001223945617676,
+        "rmse": 18.888951596178355,
+        "nasa_score": 480.88563169126047
+      },
+      "long": {
+        "samples": 86,
+        "mae": 8.588263683540877,
+        "rmse": 12.38891898475926,
+        "nasa_score": 297.797481618215
+      },
+      "both": {
+        "samples": 108,
+        "mae": 10.12427227585404,
+        "rmse": 13.303998422667435,
+        "nasa_score": 377.37866485250055
+      }
+    }
+  },
+  "test_predictions": [
+    {
+      "window_index": 0,
+      "actual_rul": 18.0,
+      "short_rul": 14.616138458251953,
+      "long_rul": 12.04392147064209,
+      "predicted_rul": 12.177618026733398,
+      "route": "both"
+    },
+    {
+      "window_index": 1,
+      "actual_rul": 79.0,
+      "short_rul": 102.93805694580078,
+      "long_rul": 96.75020599365234,
+      "predicted_rul": 97.07183837890625,
+      "route": "both"
+    },
+    {
+      "window_index": 2,
+      "actual_rul": 106.0,
+      "short_rul": 104.08078002929688,
+      "long_rul": 111.85255432128906,
+      "predicted_rul": 111.4486083984375,
+      "route": "both"
+    },
+    {
+      "window_index": 3,
+      "actual_rul": 110.0,
+      "short_rul": 75.43038940429688,
+      "long_rul": 77.51856994628906,
+      "predicted_rul": 75.43038940429688,
+      "route": "short"
+    },
+    {
+      "window_index": 4,
+      "actual_rul": 15.0,
+      "short_rul": 19.276973724365234,
+      "long_rul": 17.762205123901367,
+      "predicted_rul": 17.762205123901367,
+      "route": "long"
+    },
+    {
+      "window_index": 5,
+      "actual_rul": 125.0,
+      "short_rul": 118.4169692993164,
+      "long_rul": 119.65589904785156,
+      "predicted_rul": 119.59150695800781,
+      "route": "both"
+    },
+    {
+      "window_index": 6,
+      "actual_rul": 6.0,
+      "short_rul": 10.676559448242188,
+      "long_rul": 7.420518398284912,
+      "predicted_rul": 7.420518398284912,
+      "route": "long"
+    },
+    {
+      "window_index": 7,
+      "actual_rul": 90.0,
+      "short_rul": 56.54502868652344,
+      "long_rul": 74.93836212158203,
+      "predicted_rul": 74.93836212158203,
+      "route": "long"
+    },
+    {
+      "window_index": 8,
+      "actual_rul": 11.0,
+      "short_rul": 14.915555953979492,
+      "long_rul": 10.195035934448242,
+      "predicted_rul": 10.195035934448242,
+      "route": "long"
+    },
+    {
+      "window_index": 9,
+      "actual_rul": 79.0,
+      "short_rul": 107.65282440185547,
+      "long_rul": 104.64755249023438,
+      "predicted_rul": 104.64755249023438,
+      "route": "long"
+    },
+    {
+      "window_index": 10,
+      "actual_rul": 6.0,
+      "short_rul": 11.942652702331543,
+      "long_rul": 5.813320636749268,
+      "predicted_rul": 5.813320636749268,
+      "route": "long"
+    },
+    {
+      "window_index": 11,
+      "actual_rul": 73.0,
+      "short_rul": 107.21067810058594,
+      "long_rul": 120.5504150390625,
+      "predicted_rul": 120.5504150390625,
+      "route": "long"
+    },
+    {
+      "window_index": 12,
+      "actual_rul": 30.0,
+      "short_rul": 51.483341217041016,
+      "long_rul": 26.98573875427246,
+      "predicted_rul": 26.98573875427246,
+      "route": "long"
+    },
+    {
+      "window_index": 13,
+      "actual_rul": 11.0,
+      "short_rul": 9.860919952392578,
+      "long_rul": 13.085016250610352,
+      "predicted_rul": 13.085016250610352,
+      "route": "long"
+    },
+    {
+      "window_index": 14,
+      "actual_rul": 37.0,
+      "short_rul": 47.05556106567383,
+      "long_rul": 46.55460739135742,
+      "predicted_rul": 46.55460739135742,
+      "route": "long"
+    },
+    {
+      "window_index": 15,
+      "actual_rul": 67.0,
+      "short_rul": 113.95162200927734,
+      "long_rul": 98.3426284790039,
+      "predicted_rul": 113.95162200927734,
+      "route": "short"
+    },
+    {
+      "window_index": 16,
+      "actual_rul": 68.0,
+      "short_rul": 79.74266052246094,
+      "long_rul": 70.58668518066406,
+      "predicted_rul": 71.06259155273438,
+      "route": "both"
+    },
+    {
+      "window_index": 17,
+      "actual_rul": 99.0,
+      "short_rul": 116.77080535888672,
+      "long_rul": 111.54130554199219,
+      "predicted_rul": 116.77080535888672,
+      "route": "short"
+    },
+    {
+      "window_index": 18,
+      "actual_rul": 22.0,
+      "short_rul": 28.245634078979492,
+      "long_rul": 26.80889320373535,
+      "predicted_rul": 26.80889320373535,
+      "route": "long"
+    },
+    {
+      "window_index": 19,
+      "actual_rul": 54.0,
+      "short_rul": 83.08763885498047,
+      "long_rul": 56.49343490600586,
+      "predicted_rul": 56.49343490600586,
+      "route": "long"
+    },
+    {
+      "window_index": 20,
+      "actual_rul": 97.0,
+      "short_rul": 77.95558166503906,
+      "long_rul": 101.10626983642578,
+      "predicted_rul": 77.95558166503906,
+      "route": "short"
+    },
+    {
+      "window_index": 21,
+      "actual_rul": 10.0,
+      "short_rul": 15.163150787353516,
+      "long_rul": 14.837176322937012,
+      "predicted_rul": 14.837176322937012,
+      "route": "long"
+    },
+    {
+      "window_index": 22,
+      "actual_rul": 125.0,
+      "short_rul": 93.66975402832031,
+      "long_rul": 107.64002227783203,
+      "predicted_rul": 93.66975402832031,
+      "route": "short"
+    },
+    {
+      "window_index": 23,
+      "actual_rul": 77.0,
+      "short_rul": 74.76750183105469,
+      "long_rul": 79.60431671142578,
+      "predicted_rul": 79.35292053222656,
+      "route": "both"
+    },
+    {
+      "window_index": 24,
+      "actual_rul": 88.0,
+      "short_rul": 91.78446960449219,
+      "long_rul": 92.37427520751953,
+      "predicted_rul": 92.34362030029297,
+      "route": "both"
+    },
+    {
+      "window_index": 25,
+      "actual_rul": 125.0,
+      "short_rul": 114.84068298339844,
+      "long_rul": 119.29183959960938,
+      "predicted_rul": 119.06048583984375,
+      "route": "both"
+    },
+    {
+      "window_index": 26,
+      "actual_rul": 125.0,
+      "short_rul": 119.59436798095703,
+      "long_rul": 118.07366943359375,
+      "predicted_rul": 118.15271759033203,
+      "route": "both"
+    },
+    {
+      "window_index": 27,
+      "actual_rul": 125.0,
+      "short_rul": 111.85779571533203,
+      "long_rul": 119.53633880615234,
+      "predicted_rul": 119.53633880615234,
+      "route": "long"
+    },
+    {
+      "window_index": 28,
+      "actual_rul": 83.0,
+      "short_rul": 106.93317413330078,
+      "long_rul": 95.20796966552734,
+      "predicted_rul": 95.20796966552734,
+      "route": "long"
+    },
+    {
+      "window_index": 29,
+      "actual_rul": 78.0,
+      "short_rul": 66.84860229492188,
+      "long_rul": 61.65620803833008,
+      "predicted_rul": 61.92609405517578,
+      "route": "both"
+    },
+    {
+      "window_index": 30,
+      "actual_rul": 75.0,
+      "short_rul": 112.36349487304688,
+      "long_rul": 110.6965560913086,
+      "predicted_rul": 110.783203125,
+      "route": "both"
+    },
+    {
+      "window_index": 31,
+      "actual_rul": 11.0,
+      "short_rul": 19.7943172454834,
+      "long_rul": 14.411088943481445,
+      "predicted_rul": 14.411088943481445,
+      "route": "long"
+    },
+    {
+      "window_index": 32,
+      "actual_rul": 53.0,
+      "short_rul": 47.10199737548828,
+      "long_rul": 64.25424194335938,
+      "predicted_rul": 47.10199737548828,
+      "route": "short"
+    },
+    {
+      "window_index": 33,
+      "actual_rul": 125.0,
+      "short_rul": 120.0647201538086,
+      "long_rul": 120.2056655883789,
+      "predicted_rul": 120.0647201538086,
+      "route": "short"
+    },
+    {
+      "window_index": 34,
+      "actual_rul": 63.0,
+      "short_rul": 81.04429626464844,
+      "long_rul": 88.67527770996094,
+      "predicted_rul": 81.04429626464844,
+      "route": "short"
+    },
+    {
+      "window_index": 35,
+      "actual_rul": 100.0,
+      "short_rul": 90.42767333984375,
+      "long_rul": 85.26236724853516,
+      "predicted_rul": 85.53084564208984,
+      "route": "both"
+    },
+    {
+      "window_index": 36,
+      "actual_rul": 125.0,
+      "short_rul": 108.78972625732422,
+      "long_rul": 112.70069885253906,
+      "predicted_rul": 112.49742126464844,
+      "route": "both"
+    },
+    {
+      "window_index": 37,
+      "actual_rul": 55.0,
+      "short_rul": 70.49446105957031,
+      "long_rul": 82.98114776611328,
+      "predicted_rul": 82.98114776611328,
+      "route": "long"
+    },
+    {
+      "window_index": 38,
+      "actual_rul": 48.0,
+      "short_rul": 38.61245346069336,
+      "long_rul": 45.71543884277344,
+      "predicted_rul": 45.34624481201172,
+      "route": "both"
+    },
+    {
+      "window_index": 39,
+      "actual_rul": 37.0,
+      "short_rul": 30.322664260864258,
+      "long_rul": 39.21734619140625,
+      "predicted_rul": 39.21734619140625,
+      "route": "long"
+    },
+    {
+      "window_index": 40,
+      "actual_rul": 44.0,
+      "short_rul": 35.60200500488281,
+      "long_rul": 47.95845413208008,
+      "predicted_rul": 47.316200256347656,
+      "route": "both"
+    },
+    {
+      "window_index": 41,
+      "actual_rul": 27.0,
+      "short_rul": 24.640636444091797,
+      "long_rul": 30.054906845092773,
+      "predicted_rul": 30.054906845092773,
+      "route": "long"
+    },
+    {
+      "window_index": 42,
+      "actual_rul": 18.0,
+      "short_rul": 29.71763038635254,
+      "long_rul": 27.17674446105957,
+      "predicted_rul": 27.17674446105957,
+      "route": "long"
+    },
+    {
+      "window_index": 43,
+      "actual_rul": 6.0,
+      "short_rul": 11.358619689941406,
+      "long_rul": 10.437398910522461,
+      "predicted_rul": 10.437398910522461,
+      "route": "long"
+    },
+    {
+      "window_index": 44,
+      "actual_rul": 15.0,
+      "short_rul": 17.633981704711914,
+      "long_rul": 18.580934524536133,
+      "predicted_rul": 18.580934524536133,
+      "route": "long"
+    },
+    {
+      "window_index": 45,
+      "actual_rul": 112.0,
+      "short_rul": 119.47340393066406,
+      "long_rul": 120.29044342041016,
+      "predicted_rul": 120.24797821044922,
+      "route": "both"
+    },
+    {
+      "window_index": 46,
+      "actual_rul": 125.0,
+      "short_rul": 111.56031036376953,
+      "long_rul": 116.8252944946289,
+      "predicted_rul": 111.56031036376953,
+      "route": "short"
+    },
+    {
+      "window_index": 47,
+      "actual_rul": 13.0,
+      "short_rul": 22.497987747192383,
+      "long_rul": 22.090057373046875,
+      "predicted_rul": 22.090057373046875,
+      "route": "long"
+    },
+    {
+      "window_index": 48,
+      "actual_rul": 122.0,
+      "short_rul": 106.47266387939453,
+      "long_rul": 112.11690521240234,
+      "predicted_rul": 111.82353973388672,
+      "route": "both"
+    },
+    {
+      "window_index": 49,
+      "actual_rul": 13.0,
+      "short_rul": 13.578640937805176,
+      "long_rul": 10.667350769042969,
+      "predicted_rul": 10.667350769042969,
+      "route": "long"
+    },
+    {
+      "window_index": 50,
+      "actual_rul": 98.0,
+      "short_rul": 120.2315444946289,
+      "long_rul": 121.01138305664062,
+      "predicted_rul": 120.97085571289062,
+      "route": "both"
+    },
+    {
+      "window_index": 51,
+      "actual_rul": 53.0,
+      "short_rul": 45.61607360839844,
+      "long_rul": 61.147735595703125,
+      "predicted_rul": 60.34044647216797,
+      "route": "both"
+    },
+    {
+      "window_index": 52,
+      "actual_rul": 52.0,
+      "short_rul": 60.453060150146484,
+      "long_rul": 64.57213592529297,
+      "predicted_rul": 64.35803985595703,
+      "route": "both"
+    },
+    {
+      "window_index": 53,
+      "actual_rul": 106.0,
+      "short_rul": 117.087158203125,
+      "long_rul": 116.3713150024414,
+      "predicted_rul": 117.087158203125,
+      "route": "short"
+    },
+    {
+      "window_index": 54,
+      "actual_rul": 103.0,
+      "short_rul": 99.73297882080078,
+      "long_rul": 115.87371826171875,
+      "predicted_rul": 115.0347671508789,
+      "route": "both"
+    },
+    {
+      "window_index": 55,
+      "actual_rul": 125.0,
+      "short_rul": 120.31263732910156,
+      "long_rul": 121.13790130615234,
+      "predicted_rul": 120.31263732910156,
+      "route": "short"
+    },
+    {
+      "window_index": 56,
+      "actual_rul": 123.0,
+      "short_rul": 119.89228057861328,
+      "long_rul": 118.35529327392578,
+      "predicted_rul": 119.89228057861328,
+      "route": "short"
+    },
+    {
+      "window_index": 57,
+      "actual_rul": 26.0,
+      "short_rul": 18.545682907104492,
+      "long_rul": 22.96340560913086,
+      "predicted_rul": 22.73378562927246,
+      "route": "both"
+    },
+    {
+      "window_index": 58,
+      "actual_rul": 125.0,
+      "short_rul": 109.4403076171875,
+      "long_rul": 119.21660614013672,
+      "predicted_rul": 118.70846557617188,
+      "route": "both"
+    },
+    {
+      "window_index": 59,
+      "actual_rul": 73.0,
+      "short_rul": 85.96172332763672,
+      "long_rul": 92.87506103515625,
+      "predicted_rul": 85.96172332763672,
+      "route": "short"
+    },
+    {
+      "window_index": 60,
+      "actual_rul": 125.0,
+      "short_rul": 100.29019927978516,
+      "long_rul": 101.81438446044922,
+      "predicted_rul": 100.29019927978516,
+      "route": "short"
+    },
+    {
+      "window_index": 61,
+      "actual_rul": 39.0,
+      "short_rul": 33.117130279541016,
+      "long_rul": 35.9713134765625,
+      "predicted_rul": 35.82296371459961,
+      "route": "both"
+    },
+    {
+      "window_index": 62,
+      "actual_rul": 39.0,
+      "short_rul": 63.27449417114258,
+      "long_rul": 50.31748962402344,
+      "predicted_rul": 50.31748962402344,
+      "route": "long"
+    },
+    {
+      "window_index": 63,
+      "actual_rul": 14.0,
+      "short_rul": 11.51294231414795,
+      "long_rul": 15.993062019348145,
+      "predicted_rul": 15.760198593139648,
+      "route": "both"
+    },
+    {
+      "window_index": 64,
+      "actual_rul": 11.0,
+      "short_rul": 10.902322769165039,
+      "long_rul": 6.51377534866333,
+      "predicted_rul": 6.51377534866333,
+      "route": "long"
+    },
+    {
+      "window_index": 65,
+      "actual_rul": 121.0,
+      "short_rul": 106.07359313964844,
+      "long_rul": 109.24388122558594,
+      "predicted_rul": 106.07359313964844,
+      "route": "short"
+    },
+    {
+      "window_index": 66,
+      "actual_rul": 86.0,
+      "short_rul": 92.91493225097656,
+      "long_rul": 86.4686050415039,
+      "predicted_rul": 86.80366516113281,
+      "route": "both"
+    },
+    {
+      "window_index": 67,
+      "actual_rul": 56.0,
+      "short_rul": 44.636314392089844,
+      "long_rul": 53.19884490966797,
+      "predicted_rul": 52.753787994384766,
+      "route": "both"
+    },
+    {
+      "window_index": 68,
+      "actual_rul": 115.0,
+      "short_rul": 109.45440673828125,
+      "long_rul": 119.10245513916016,
+      "predicted_rul": 118.60098266601562,
+      "route": "both"
+    },
+    {
+      "window_index": 69,
+      "actual_rul": 17.0,
+      "short_rul": 13.009845733642578,
+      "long_rul": 14.34199047088623,
+      "predicted_rul": 14.34199047088623,
+      "route": "long"
+    },
+    {
+      "window_index": 70,
+      "actual_rul": 125.0,
+      "short_rul": 118.93464660644531,
+      "long_rul": 120.87454223632812,
+      "predicted_rul": 118.93464660644531,
+      "route": "short"
+    },
+    {
+      "window_index": 71,
+      "actual_rul": 104.0,
+      "short_rul": 84.38597869873047,
+      "long_rul": 93.68113708496094,
+      "predicted_rul": 84.38597869873047,
+      "route": "short"
+    },
+    {
+      "window_index": 72,
+      "actual_rul": 78.0,
+      "short_rul": 88.84510803222656,
+      "long_rul": 91.72473907470703,
+      "predicted_rul": 91.57506561279297,
+      "route": "both"
+    },
+    {
+      "window_index": 73,
+      "actual_rul": 86.0,
+      "short_rul": 115.07913208007812,
+      "long_rul": 117.66966247558594,
+      "predicted_rul": 115.07913208007812,
+      "route": "short"
+    },
+    {
+      "window_index": 74,
+      "actual_rul": 98.0,
+      "short_rul": 86.51542663574219,
+      "long_rul": 82.67044067382812,
+      "predicted_rul": 82.87029266357422,
+      "route": "both"
+    },
+    {
+      "window_index": 75,
+      "actual_rul": 36.0,
+      "short_rul": 38.7740592956543,
+      "long_rul": 41.69732666015625,
+      "predicted_rul": 41.69732666015625,
+      "route": "long"
+    },
+    {
+      "window_index": 76,
+      "actual_rul": 94.0,
+      "short_rul": 106.40255737304688,
+      "long_rul": 116.4107894897461,
+      "predicted_rul": 106.40255737304688,
+      "route": "short"
+    },
+    {
+      "window_index": 77,
+      "actual_rul": 52.0,
+      "short_rul": 68.3403091430664,
+      "long_rul": 71.4927749633789,
+      "predicted_rul": 68.3403091430664,
+      "route": "short"
+    },
+    {
+      "window_index": 78,
+      "actual_rul": 91.0,
+      "short_rul": 111.71843719482422,
+      "long_rul": 104.03739166259766,
+      "predicted_rul": 104.43663024902344,
+      "route": "both"
+    },
+    {
+      "window_index": 79,
+      "actual_rul": 15.0,
+      "short_rul": 12.283434867858887,
+      "long_rul": 6.390924453735352,
+      "predicted_rul": 6.390924453735352,
+      "route": "long"
+    },
+    {
+      "window_index": 80,
+      "actual_rul": 125.0,
+      "short_rul": 118.58699035644531,
+      "long_rul": 118.42536926269531,
+      "predicted_rul": 118.43377685546875,
+      "route": "both"
+    },
+    {
+      "window_index": 81,
+      "actual_rul": 74.0,
+      "short_rul": 103.51656341552734,
+      "long_rul": 100.91746520996094,
+      "predicted_rul": 100.91746520996094,
+      "route": "long"
+    },
+    {
+      "window_index": 82,
+      "actual_rul": 125.0,
+      "short_rul": 112.3387680053711,
+      "long_rul": 115.34298706054688,
+      "predicted_rul": 115.18683624267578,
+      "route": "both"
+    },
+    {
+      "window_index": 83,
+      "actual_rul": 17.0,
+      "short_rul": 15.808615684509277,
+      "long_rul": 19.590099334716797,
+      "predicted_rul": 19.590099334716797,
+      "route": "long"
+    },
+    {
+      "window_index": 84,
+      "actual_rul": 47.0,
+      "short_rul": 42.916412353515625,
+      "long_rul": 50.92641067504883,
+      "predicted_rul": 42.916412353515625,
+      "route": "short"
+    },
+    {
+      "window_index": 85,
+      "actual_rul": 125.0,
+      "short_rul": 110.31539154052734,
+      "long_rul": 104.8853530883789,
+      "predicted_rul": 110.31539154052734,
+      "route": "short"
+    },
+    {
+      "window_index": 86,
+      "actual_rul": 21.0,
+      "short_rul": 26.538890838623047,
+      "long_rul": 19.023874282836914,
+      "predicted_rul": 19.023874282836914,
+      "route": "long"
+    },
+    {
+      "window_index": 87,
+      "actual_rul": 79.0,
+      "short_rul": 72.28014373779297,
+      "long_rul": 104.01592254638672,
+      "predicted_rul": 102.36639404296875,
+      "route": "both"
+    },
+    {
+      "window_index": 88,
+      "actual_rul": 97.0,
+      "short_rul": 101.88721466064453,
+      "long_rul": 104.88717651367188,
+      "predicted_rul": 101.88721466064453,
+      "route": "short"
+    },
+    {
+      "window_index": 89,
+      "actual_rul": 8.0,
+      "short_rul": 13.373456001281738,
+      "long_rul": 11.742880821228027,
+      "predicted_rul": 11.742880821228027,
+      "route": "long"
+    },
+    {
+      "window_index": 90,
+      "actual_rul": 9.0,
+      "short_rul": 8.283761978149414,
+      "long_rul": 6.243359565734863,
+      "predicted_rul": 6.349414348602295,
+      "route": "both"
+    },
+    {
+      "window_index": 91,
+      "actual_rul": 73.0,
+      "short_rul": 90.07746887207031,
+      "long_rul": 99.91496276855469,
+      "predicted_rul": 99.40364074707031,
+      "route": "both"
+    },
+    {
+      "window_index": 92,
+      "actual_rul": 125.0,
+      "short_rul": 111.04467010498047,
+      "long_rul": 119.27611541748047,
+      "predicted_rul": 118.84827423095703,
+      "route": "both"
+    },
+    {
+      "window_index": 93,
+      "actual_rul": 97.0,
+      "short_rul": 85.09650421142578,
+      "long_rul": 99.02083587646484,
+      "predicted_rul": 85.09650421142578,
+      "route": "short"
+    },
+    {
+      "window_index": 94,
+      "actual_rul": 73.0,
+      "short_rul": 87.21333312988281,
+      "long_rul": 106.34165954589844,
+      "predicted_rul": 106.34165954589844,
+      "route": "long"
+    },
+    {
+      "window_index": 95,
+      "actual_rul": 49.0,
+      "short_rul": 31.183347702026367,
+      "long_rul": 40.134300231933594,
+      "predicted_rul": 31.183347702026367,
+      "route": "short"
+    },
+    {
+      "window_index": 96,
+      "actual_rul": 31.0,
+      "short_rul": 15.375566482543945,
+      "long_rul": 17.271394729614258,
+      "predicted_rul": 17.172855377197266,
+      "route": "both"
+    },
+    {
+      "window_index": 97,
+      "actual_rul": 97.0,
+      "short_rul": 86.72408294677734,
+      "long_rul": 95.0628433227539,
+      "predicted_rul": 94.62942504882812,
+      "route": "both"
+    },
+    {
+      "window_index": 98,
+      "actual_rul": 9.0,
+      "short_rul": 14.242708206176758,
+      "long_rul": 11.047060012817383,
+      "predicted_rul": 11.047060012817383,
+      "route": "long"
+    },
+    {
+      "window_index": 99,
+      "actual_rul": 14.0,
+      "short_rul": 19.891361236572266,
+      "long_rul": 13.902565002441406,
+      "predicted_rul": 13.902565002441406,
+      "route": "long"
+    },
+    {
+      "window_index": 100,
+      "actual_rul": 106.0,
+      "short_rul": 117.88335418701172,
+      "long_rul": 117.57331848144531,
+      "predicted_rul": 117.57331848144531,
+      "route": "long"
+    },
+    {
+      "window_index": 101,
+      "actual_rul": 8.0,
+      "short_rul": 8.90056324005127,
+      "long_rul": 8.613483428955078,
+      "predicted_rul": 8.628405570983887,
+      "route": "both"
+    },
+    {
+      "window_index": 102,
+      "actual_rul": 8.0,
+      "short_rul": 9.848552703857422,
+      "long_rul": 6.3441596031188965,
+      "predicted_rul": 6.3441596031188965,
+      "route": "long"
+    },
+    {
+      "window_index": 103,
+      "actual_rul": 106.0,
+      "short_rul": 86.76873779296875,
+      "long_rul": 89.5195541381836,
+      "predicted_rul": 89.5195541381836,
+      "route": "long"
+    },
+    {
+      "window_index": 104,
+      "actual_rul": 116.0,
+      "short_rul": 113.46530151367188,
+      "long_rul": 120.28994750976562,
+      "predicted_rul": 119.93522644042969,
+      "route": "both"
+    },
+    {
+      "window_index": 105,
+      "actual_rul": 120.0,
+      "short_rul": 110.00651550292969,
+      "long_rul": 103.39114379882812,
+      "predicted_rul": 110.00651550292969,
+      "route": "short"
+    },
+    {
+      "window_index": 106,
+      "actual_rul": 61.0,
+      "short_rul": 50.74262237548828,
+      "long_rul": 55.70889663696289,
+      "predicted_rul": 55.45076370239258,
+      "route": "both"
+    },
+    {
+      "window_index": 107,
+      "actual_rul": 125.0,
+      "short_rul": 116.37723541259766,
+      "long_rul": 111.78851318359375,
+      "predicted_rul": 112.02702331542969,
+      "route": "both"
+    },
+    {
+      "window_index": 108,
+      "actual_rul": 35.0,
+      "short_rul": 38.39226531982422,
+      "long_rul": 36.41515350341797,
+      "predicted_rul": 36.51791763305664,
+      "route": "both"
+    },
+    {
+      "window_index": 109,
+      "actual_rul": 80.0,
+      "short_rul": 79.25238037109375,
+      "long_rul": 77.03424835205078,
+      "predicted_rul": 77.03424835205078,
+      "route": "long"
+    },
+    {
+      "window_index": 110,
+      "actual_rul": 9.0,
+      "short_rul": 18.282211303710938,
+      "long_rul": 11.989062309265137,
+      "predicted_rul": 11.989062309265137,
+      "route": "long"
+    },
+    {
+      "window_index": 111,
+      "actual_rul": 50.0,
+      "short_rul": 79.15748596191406,
+      "long_rul": 74.1353530883789,
+      "predicted_rul": 74.3963851928711,
+      "route": "both"
+    },
+    {
+      "window_index": 112,
+      "actual_rul": 125.0,
+      "short_rul": 120.32416534423828,
+      "long_rul": 121.21089172363281,
+      "predicted_rul": 121.16480255126953,
+      "route": "both"
+    },
+    {
+      "window_index": 113,
+      "actual_rul": 78.0,
+      "short_rul": 81.81254577636719,
+      "long_rul": 99.73831939697266,
+      "predicted_rul": 99.73831939697266,
+      "route": "long"
+    },
+    {
+      "window_index": 114,
+      "actual_rul": 91.0,
+      "short_rul": 48.83320999145508,
+      "long_rul": 65.046630859375,
+      "predicted_rul": 65.046630859375,
+      "route": "long"
+    },
+    {
+      "window_index": 115,
+      "actual_rul": 7.0,
+      "short_rul": 7.850466251373291,
+      "long_rul": 5.270989418029785,
+      "predicted_rul": 5.270989418029785,
+      "route": "long"
+    },
+    {
+      "window_index": 116,
+      "actual_rul": 125.0,
+      "short_rul": 110.827392578125,
+      "long_rul": 119.18341827392578,
+      "predicted_rul": 110.827392578125,
+      "route": "short"
+    },
+    {
+      "window_index": 117,
+      "actual_rul": 125.0,
+      "short_rul": 112.86608123779297,
+      "long_rul": 110.57905578613281,
+      "predicted_rul": 110.69793701171875,
+      "route": "both"
+    },
+    {
+      "window_index": 118,
+      "actual_rul": 106.0,
+      "short_rul": 102.16472625732422,
+      "long_rul": 113.80157470703125,
+      "predicted_rul": 102.16472625732422,
+      "route": "short"
+    },
+    {
+      "window_index": 119,
+      "actual_rul": 15.0,
+      "short_rul": 26.088302612304688,
+      "long_rul": 21.696548461914062,
+      "predicted_rul": 21.696548461914062,
+      "route": "long"
+    },
+    {
+      "window_index": 120,
+      "actual_rul": 67.0,
+      "short_rul": 79.36753845214844,
+      "long_rul": 72.75386810302734,
+      "predicted_rul": 72.75386810302734,
+      "route": "long"
+    },
+    {
+      "window_index": 121,
+      "actual_rul": 125.0,
+      "short_rul": 116.29949188232422,
+      "long_rul": 115.57371520996094,
+      "predicted_rul": 116.29949188232422,
+      "route": "short"
+    },
+    {
+      "window_index": 122,
+      "actual_rul": 125.0,
+      "short_rul": 111.49823760986328,
+      "long_rul": 112.19934844970703,
+      "predicted_rul": 112.16291046142578,
+      "route": "both"
+    },
+    {
+      "window_index": 123,
+      "actual_rul": 7.0,
+      "short_rul": 10.567242622375488,
+      "long_rul": 6.747486591339111,
+      "predicted_rul": 6.747486591339111,
+      "route": "long"
+    },
+    {
+      "window_index": 124,
+      "actual_rul": 125.0,
+      "short_rul": 87.29083251953125,
+      "long_rul": 111.14271545410156,
+      "predicted_rul": 87.29083251953125,
+      "route": "short"
+    },
+    {
+      "window_index": 125,
+      "actual_rul": 124.0,
+      "short_rul": 116.00318908691406,
+      "long_rul": 111.01187896728516,
+      "predicted_rul": 116.00318908691406,
+      "route": "short"
+    },
+    {
+      "window_index": 126,
+      "actual_rul": 82.0,
+      "short_rul": 67.23821258544922,
+      "long_rul": 74.0129165649414,
+      "predicted_rul": 73.6607894897461,
+      "route": "both"
+    },
+    {
+      "window_index": 127,
+      "actual_rul": 108.0,
+      "short_rul": 98.48075866699219,
+      "long_rul": 102.04727172851562,
+      "predicted_rul": 101.86189270019531,
+      "route": "both"
+    },
+    {
+      "window_index": 128,
+      "actual_rul": 79.0,
+      "short_rul": 75.66339111328125,
+      "long_rul": 76.38204956054688,
+      "predicted_rul": 76.34469604492188,
+      "route": "both"
+    },
+    {
+      "window_index": 129,
+      "actual_rul": 121.0,
+      "short_rul": 99.63159942626953,
+      "long_rul": 117.18472290039062,
+      "predicted_rul": 99.63159942626953,
+      "route": "short"
+    },
+    {
+      "window_index": 130,
+      "actual_rul": 120.0,
+      "short_rul": 113.55046844482422,
+      "long_rul": 110.5299072265625,
+      "predicted_rul": 110.68690490722656,
+      "route": "both"
+    },
+    {
+      "window_index": 131,
+      "actual_rul": 39.0,
+      "short_rul": 57.1221809387207,
+      "long_rul": 59.807369232177734,
+      "predicted_rul": 57.1221809387207,
+      "route": "short"
+    },
+    {
+      "window_index": 132,
+      "actual_rul": 38.0,
+      "short_rul": 59.0053596496582,
+      "long_rul": 64.25896453857422,
+      "predicted_rul": 64.25896453857422,
+      "route": "long"
+    },
+    {
+      "window_index": 133,
+      "actual_rul": 9.0,
+      "short_rul": 15.90220832824707,
+      "long_rul": 8.07675838470459,
+      "predicted_rul": 8.07675838470459,
+      "route": "long"
+    },
+    {
+      "window_index": 134,
+      "actual_rul": 125.0,
+      "short_rul": 120.15215301513672,
+      "long_rul": 119.13803100585938,
+      "predicted_rul": 120.15215301513672,
+      "route": "short"
+    },
+    {
+      "window_index": 135,
+      "actual_rul": 87.0,
+      "short_rul": 79.67642974853516,
+      "long_rul": 107.45455932617188,
+      "predicted_rul": 106.01073455810547,
+      "route": "both"
+    },
+    {
+      "window_index": 136,
+      "actual_rul": 88.0,
+      "short_rul": 85.6854019165039,
+      "long_rul": 92.11268615722656,
+      "predicted_rul": 92.11268615722656,
+      "route": "long"
+    },
+    {
+      "window_index": 137,
+      "actual_rul": 7.0,
+      "short_rul": 7.545480728149414,
+      "long_rul": 4.459439754486084,
+      "predicted_rul": 7.545480728149414,
+      "route": "short"
+    },
+    {
+      "window_index": 138,
+      "actual_rul": 51.0,
+      "short_rul": 71.09254455566406,
+      "long_rul": 75.31488800048828,
+      "predicted_rul": 75.31488800048828,
+      "route": "long"
+    },
+    {
+      "window_index": 139,
+      "actual_rul": 55.0,
+      "short_rul": 45.66401290893555,
+      "long_rul": 62.28195571899414,
+      "predicted_rul": 61.4182014465332,
+      "route": "both"
+    },
+    {
+      "window_index": 140,
+      "actual_rul": 125.0,
+      "short_rul": 116.5070571899414,
+      "long_rul": 118.10350036621094,
+      "predicted_rul": 118.02052307128906,
+      "route": "both"
+    },
+    {
+      "window_index": 141,
+      "actual_rul": 47.0,
+      "short_rul": 23.645780563354492,
+      "long_rul": 25.629865646362305,
+      "predicted_rul": 25.52674102783203,
+      "route": "both"
+    },
+    {
+      "window_index": 142,
+      "actual_rul": 81.0,
+      "short_rul": 78.2564926147461,
+      "long_rul": 84.9625473022461,
+      "predicted_rul": 84.61398315429688,
+      "route": "both"
+    },
+    {
+      "window_index": 143,
+      "actual_rul": 43.0,
+      "short_rul": 44.505794525146484,
+      "long_rul": 28.806386947631836,
+      "predicted_rul": 28.806386947631836,
+      "route": "long"
+    },
+    {
+      "window_index": 144,
+      "actual_rul": 98.0,
+      "short_rul": 118.14087677001953,
+      "long_rul": 112.77207946777344,
+      "predicted_rul": 113.05113983154297,
+      "route": "both"
+    },
+    {
+      "window_index": 145,
+      "actual_rul": 10.0,
+      "short_rul": 17.602815628051758,
+      "long_rul": 11.195975303649902,
+      "predicted_rul": 11.195975303649902,
+      "route": "long"
+    },
+    {
+      "window_index": 146,
+      "actual_rul": 92.0,
+      "short_rul": 92.66211700439453,
+      "long_rul": 108.48495483398438,
+      "predicted_rul": 107.66252899169922,
+      "route": "both"
+    },
+    {
+      "window_index": 147,
+      "actual_rul": 11.0,
+      "short_rul": 17.31125831604004,
+      "long_rul": 10.017486572265625,
+      "predicted_rul": 10.017486572265625,
+      "route": "long"
+    },
+    {
+      "window_index": 148,
+      "actual_rul": 125.0,
+      "short_rul": 108.99317169189453,
+      "long_rul": 112.23001098632812,
+      "predicted_rul": 112.06177520751953,
+      "route": "both"
+    },
+    {
+      "window_index": 149,
+      "actual_rul": 34.0,
+      "short_rul": 37.042476654052734,
+      "long_rul": 37.405643463134766,
+      "predicted_rul": 37.38676834106445,
+      "route": "both"
+    },
+    {
+      "window_index": 150,
+      "actual_rul": 115.0,
+      "short_rul": 105.27745056152344,
+      "long_rul": 108.12891387939453,
+      "predicted_rul": 105.27745056152344,
+      "route": "short"
+    },
+    {
+      "window_index": 151,
+      "actual_rul": 59.0,
+      "short_rul": 103.86225891113281,
+      "long_rul": 76.8741455078125,
+      "predicted_rul": 103.86225891113281,
+      "route": "short"
+    },
+    {
+      "window_index": 152,
+      "actual_rul": 99.0,
+      "short_rul": 99.7984619140625,
+      "long_rul": 100.09288787841797,
+      "predicted_rul": 100.07758331298828,
+      "route": "both"
+    },
+    {
+      "window_index": 153,
+      "actual_rul": 103.0,
+      "short_rul": 102.04557037353516,
+      "long_rul": 107.4132080078125,
+      "predicted_rul": 102.04557037353516,
+      "route": "short"
+    },
+    {
+      "window_index": 154,
+      "actual_rul": 108.0,
+      "short_rul": 120.0847396850586,
+      "long_rul": 116.24919891357422,
+      "predicted_rul": 116.44856262207031,
+      "route": "both"
+    },
+    {
+      "window_index": 155,
+      "actual_rul": 83.0,
+      "short_rul": 117.96682739257812,
+      "long_rul": 115.27200317382812,
+      "predicted_rul": 117.96682739257812,
+      "route": "short"
+    },
+    {
+      "window_index": 156,
+      "actual_rul": 125.0,
+      "short_rul": 119.5993423461914,
+      "long_rul": 115.38004302978516,
+      "predicted_rul": 119.5993423461914,
+      "route": "short"
+    },
+    {
+      "window_index": 157,
+      "actual_rul": 15.0,
+      "short_rul": 17.004243850708008,
+      "long_rul": 22.494667053222656,
+      "predicted_rul": 22.494667053222656,
+      "route": "long"
+    },
+    {
+      "window_index": 158,
+      "actual_rul": 9.0,
+      "short_rul": 8.081914901733398,
+      "long_rul": 9.039067268371582,
+      "predicted_rul": 9.039067268371582,
+      "route": "long"
+    },
+    {
+      "window_index": 159,
+      "actual_rul": 42.0,
+      "short_rul": 50.3252067565918,
+      "long_rul": 56.41425323486328,
+      "predicted_rul": 56.41425323486328,
+      "route": "long"
+    },
+    {
+      "window_index": 160,
+      "actual_rul": 13.0,
+      "short_rul": 22.93326759338379,
+      "long_rul": 19.03638458251953,
+      "predicted_rul": 19.03638458251953,
+      "route": "long"
+    },
+    {
+      "window_index": 161,
+      "actual_rul": 41.0,
+      "short_rul": 59.95589065551758,
+      "long_rul": 53.58805465698242,
+      "predicted_rul": 59.95589065551758,
+      "route": "short"
+    },
+    {
+      "window_index": 162,
+      "actual_rul": 88.0,
+      "short_rul": 72.0032958984375,
+      "long_rul": 90.44404602050781,
+      "predicted_rul": 89.48554992675781,
+      "route": "both"
+    },
+    {
+      "window_index": 163,
+      "actual_rul": 14.0,
+      "short_rul": 14.554858207702637,
+      "long_rul": 12.049232482910156,
+      "predicted_rul": 12.049232482910156,
+      "route": "long"
+    },
+    {
+      "window_index": 164,
+      "actual_rul": 125.0,
+      "short_rul": 114.15096282958984,
+      "long_rul": 119.22269439697266,
+      "predicted_rul": 118.9590835571289,
+      "route": "both"
+    },
+    {
+      "window_index": 165,
+      "actual_rul": 125.0,
+      "short_rul": 108.53277587890625,
+      "long_rul": 113.05115509033203,
+      "predicted_rul": 108.53277587890625,
+      "route": "short"
+    },
+    {
+      "window_index": 166,
+      "actual_rul": 96.0,
+      "short_rul": 101.31310272216797,
+      "long_rul": 109.19254302978516,
+      "predicted_rul": 109.19254302978516,
+      "route": "long"
+    },
+    {
+      "window_index": 167,
+      "actual_rul": 82.0,
+      "short_rul": 107.94766998291016,
+      "long_rul": 105.18425750732422,
+      "predicted_rul": 105.32789611816406,
+      "route": "both"
+    },
+    {
+      "window_index": 168,
+      "actual_rul": 125.0,
+      "short_rul": 94.75576782226562,
+      "long_rul": 110.13579559326172,
+      "predicted_rul": 94.75576782226562,
+      "route": "short"
+    },
+    {
+      "window_index": 169,
+      "actual_rul": 125.0,
+      "short_rul": 104.19841003417969,
+      "long_rul": 105.75182342529297,
+      "predicted_rul": 105.75182342529297,
+      "route": "long"
+    },
+    {
+      "window_index": 170,
+      "actual_rul": 36.0,
+      "short_rul": 26.30699920654297,
+      "long_rul": 29.378196716308594,
+      "predicted_rul": 29.378196716308594,
+      "route": "long"
+    },
+    {
+      "window_index": 171,
+      "actual_rul": 107.0,
+      "short_rul": 99.9126205444336,
+      "long_rul": 108.86663055419922,
+      "predicted_rul": 108.40122985839844,
+      "route": "both"
+    },
+    {
+      "window_index": 172,
+      "actual_rul": 14.0,
+      "short_rul": 11.84873104095459,
+      "long_rul": 14.543649673461914,
+      "predicted_rul": 11.84873104095459,
+      "route": "short"
+    },
+    {
+      "window_index": 173,
+      "actual_rul": 95.0,
+      "short_rul": 83.54168701171875,
+      "long_rul": 93.8297348022461,
+      "predicted_rul": 83.54168701171875,
+      "route": "short"
+    },
+    {
+      "window_index": 174,
+      "actual_rul": 125.0,
+      "short_rul": 118.98596954345703,
+      "long_rul": 117.00543212890625,
+      "predicted_rul": 117.1083755493164,
+      "route": "both"
+    },
+    {
+      "window_index": 175,
+      "actual_rul": 23.0,
+      "short_rul": 30.761201858520508,
+      "long_rul": 29.915128707885742,
+      "predicted_rul": 29.915128707885742,
+      "route": "long"
+    },
+    {
+      "window_index": 176,
+      "actual_rul": 6.0,
+      "short_rul": 11.185286521911621,
+      "long_rul": 5.442336082458496,
+      "predicted_rul": 5.442336082458496,
+      "route": "long"
+    },
+    {
+      "window_index": 177,
+      "actual_rul": 125.0,
+      "short_rul": 106.71439361572266,
+      "long_rul": 117.15092468261719,
+      "predicted_rul": 106.71439361572266,
+      "route": "short"
+    },
+    {
+      "window_index": 178,
+      "actual_rul": 35.0,
+      "short_rul": 37.96125030517578,
+      "long_rul": 46.10622024536133,
+      "predicted_rul": 45.68286895751953,
+      "route": "both"
+    },
+    {
+      "window_index": 179,
+      "actual_rul": 97.0,
+      "short_rul": 86.6256332397461,
+      "long_rul": 99.58656311035156,
+      "predicted_rul": 86.6256332397461,
+      "route": "short"
+    },
+    {
+      "window_index": 180,
+      "actual_rul": 68.0,
+      "short_rul": 52.218238830566406,
+      "long_rul": 61.63657760620117,
+      "predicted_rul": 61.14704132080078,
+      "route": "both"
+    },
+    {
+      "window_index": 181,
+      "actual_rul": 14.0,
+      "short_rul": 10.937976837158203,
+      "long_rul": 13.348681449890137,
+      "predicted_rul": 13.223380088806152,
+      "route": "both"
+    },
+    {
+      "window_index": 182,
+      "actual_rul": 67.0,
+      "short_rul": 75.83346557617188,
+      "long_rul": 72.18769836425781,
+      "predicted_rul": 72.377197265625,
+      "route": "both"
+    },
+    {
+      "window_index": 183,
+      "actual_rul": 125.0,
+      "short_rul": 120.17041778564453,
+      "long_rul": 121.3029556274414,
+      "predicted_rul": 121.24408721923828,
+      "route": "both"
+    },
+    {
+      "window_index": 184,
+      "actual_rul": 19.0,
+      "short_rul": 15.740681648254395,
+      "long_rul": 9.876859664916992,
+      "predicted_rul": 9.876859664916992,
+      "route": "long"
+    },
+    {
+      "window_index": 185,
+      "actual_rul": 10.0,
+      "short_rul": 8.629301071166992,
+      "long_rul": 7.199491024017334,
+      "predicted_rul": 7.199491024017334,
+      "route": "long"
+    },
+    {
+      "window_index": 186,
+      "actual_rul": 125.0,
+      "short_rul": 111.76763153076172,
+      "long_rul": 117.10246276855469,
+      "predicted_rul": 111.76763153076172,
+      "route": "short"
+    },
+    {
+      "window_index": 187,
+      "actual_rul": 125.0,
+      "short_rul": 99.49449920654297,
+      "long_rul": 112.9166259765625,
+      "predicted_rul": 112.21897888183594,
+      "route": "both"
+    },
+    {
+      "window_index": 188,
+      "actual_rul": 43.0,
+      "short_rul": 52.56797790527344,
+      "long_rul": 57.25232696533203,
+      "predicted_rul": 57.25232696533203,
+      "route": "long"
+    },
+    {
+      "window_index": 189,
+      "actual_rul": 12.0,
+      "short_rul": 12.405282974243164,
+      "long_rul": 15.562793731689453,
+      "predicted_rul": 15.398675918579102,
+      "route": "both"
+    },
+    {
+      "window_index": 190,
+      "actual_rul": 125.0,
+      "short_rul": 96.82804107666016,
+      "long_rul": 111.57528686523438,
+      "predicted_rul": 110.80876922607422,
+      "route": "both"
+    },
+    {
+      "window_index": 191,
+      "actual_rul": 13.0,
+      "short_rul": 15.808636665344238,
+      "long_rul": 17.243425369262695,
+      "predicted_rul": 17.168848037719727,
+      "route": "both"
+    },
+    {
+      "window_index": 192,
+      "actual_rul": 37.0,
+      "short_rul": 26.45389175415039,
+      "long_rul": 38.61534881591797,
+      "predicted_rul": 26.45389175415039,
+      "route": "short"
+    },
+    {
+      "window_index": 193,
+      "actual_rul": 122.0,
+      "short_rul": 118.60663604736328,
+      "long_rul": 114.3849105834961,
+      "predicted_rul": 118.60663604736328,
+      "route": "short"
+    },
+    {
+      "window_index": 194,
+      "actual_rul": 80.0,
+      "short_rul": 55.31632995605469,
+      "long_rul": 69.78589630126953,
+      "predicted_rul": 69.0338134765625,
+      "route": "both"
+    },
+    {
+      "window_index": 195,
+      "actual_rul": 93.0,
+      "short_rul": 117.75676727294922,
+      "long_rul": 116.78777313232422,
+      "predicted_rul": 116.83814239501953,
+      "route": "both"
+    },
+    {
+      "window_index": 196,
+      "actual_rul": 125.0,
+      "short_rul": 119.74769592285156,
+      "long_rul": 120.50848388671875,
+      "predicted_rul": 120.46894836425781,
+      "route": "both"
+    },
+    {
+      "window_index": 197,
+      "actual_rul": 32.0,
+      "short_rul": 66.18452453613281,
+      "long_rul": 46.450721740722656,
+      "predicted_rul": 46.450721740722656,
+      "route": "long"
+    },
+    {
+      "window_index": 198,
+      "actual_rul": 103.0,
+      "short_rul": 120.10330200195312,
+      "long_rul": 118.97492218017578,
+      "predicted_rul": 119.03357696533203,
+      "route": "both"
+    },
+    {
+      "window_index": 199,
+      "actual_rul": 125.0,
+      "short_rul": 99.30912017822266,
+      "long_rul": 113.61724090576172,
+      "predicted_rul": 112.87355041503906,
+      "route": "both"
+    },
+    {
+      "window_index": 200,
+      "actual_rul": 111.0,
+      "short_rul": 115.07328033447266,
+      "long_rul": 101.28385162353516,
+      "predicted_rul": 101.28385162353516,
+      "route": "long"
+    },
+    {
+      "window_index": 201,
+      "actual_rul": 68.0,
+      "short_rul": 105.4560775756836,
+      "long_rul": 109.71217346191406,
+      "predicted_rul": 109.49095153808594,
+      "route": "both"
+    },
+    {
+      "window_index": 202,
+      "actual_rul": 125.0,
+      "short_rul": 118.33747100830078,
+      "long_rul": 120.41883087158203,
+      "predicted_rul": 118.33747100830078,
+      "route": "short"
+    },
+    {
+      "window_index": 203,
+      "actual_rul": 121.0,
+      "short_rul": 119.29354095458984,
+      "long_rul": 119.98795318603516,
+      "predicted_rul": 119.29354095458984,
+      "route": "short"
+    },
+    {
+      "window_index": 204,
+      "actual_rul": 125.0,
+      "short_rul": 109.49705505371094,
+      "long_rul": 114.77178192138672,
+      "predicted_rul": 109.49705505371094,
+      "route": "short"
+    },
+    {
+      "window_index": 205,
+      "actual_rul": 48.0,
+      "short_rul": 52.904388427734375,
+      "long_rul": 59.70296096801758,
+      "predicted_rul": 52.904388427734375,
+      "route": "short"
+    },
+    {
+      "window_index": 206,
+      "actual_rul": 85.0,
+      "short_rul": 80.01052856445312,
+      "long_rul": 94.53325653076172,
+      "predicted_rul": 93.77841186523438,
+      "route": "both"
+    },
+    {
+      "window_index": 207,
+      "actual_rul": 8.0,
+      "short_rul": 13.628907203674316,
+      "long_rul": 12.02858829498291,
+      "predicted_rul": 12.02858829498291,
+      "route": "long"
+    },
+    {
+      "window_index": 208,
+      "actual_rul": 23.0,
+      "short_rul": 70.47441864013672,
+      "long_rul": 31.30120086669922,
+      "predicted_rul": 31.30120086669922,
+      "route": "long"
+    },
+    {
+      "window_index": 209,
+      "actual_rul": 8.0,
+      "short_rul": 12.468772888183594,
+      "long_rul": 6.405650615692139,
+      "predicted_rul": 6.405650615692139,
+      "route": "long"
+    },
+    {
+      "window_index": 210,
+      "actual_rul": 6.0,
+      "short_rul": 10.26313304901123,
+      "long_rul": 7.6369171142578125,
+      "predicted_rul": 7.773420333862305,
+      "route": "both"
+    },
+    {
+      "window_index": 211,
+      "actual_rul": 57.0,
+      "short_rul": 86.3113784790039,
+      "long_rul": 93.4366683959961,
+      "predicted_rul": 86.3113784790039,
+      "route": "short"
+    },
+    {
+      "window_index": 212,
+      "actual_rul": 83.0,
+      "short_rul": 77.09526824951172,
+      "long_rul": 93.31937408447266,
+      "predicted_rul": 93.31937408447266,
+      "route": "long"
+    },
+    {
+      "window_index": 213,
+      "actual_rul": 125.0,
+      "short_rul": 114.59773254394531,
+      "long_rul": 108.00004577636719,
+      "predicted_rul": 114.59773254394531,
+      "route": "short"
+    },
+    {
+      "window_index": 214,
+      "actual_rul": 101.0,
+      "short_rul": 95.26303100585938,
+      "long_rul": 107.93248748779297,
+      "predicted_rul": 95.26303100585938,
+      "route": "short"
+    },
+    {
+      "window_index": 215,
+      "actual_rul": 81.0,
+      "short_rul": 99.823486328125,
+      "long_rul": 106.31505584716797,
+      "predicted_rul": 99.823486328125,
+      "route": "short"
+    },
+    {
+      "window_index": 216,
+      "actual_rul": 86.0,
+      "short_rul": 118.78131103515625,
+      "long_rul": 119.90238952636719,
+      "predicted_rul": 119.84412384033203,
+      "route": "both"
+    },
+    {
+      "window_index": 217,
+      "actual_rul": 125.0,
+      "short_rul": 119.87191772460938,
+      "long_rul": 120.21533966064453,
+      "predicted_rul": 120.19749450683594,
+      "route": "both"
+    },
+    {
+      "window_index": 218,
+      "actual_rul": 73.0,
+      "short_rul": 93.58885955810547,
+      "long_rul": 94.75503540039062,
+      "predicted_rul": 94.75503540039062,
+      "route": "long"
+    },
+    {
+      "window_index": 219,
+      "actual_rul": 121.0,
+      "short_rul": 114.53710174560547,
+      "long_rul": 119.69358825683594,
+      "predicted_rul": 119.69358825683594,
+      "route": "long"
+    },
+    {
+      "window_index": 220,
+      "actual_rul": 125.0,
+      "short_rul": 106.98651885986328,
+      "long_rul": 105.66438293457031,
+      "predicted_rul": 105.66438293457031,
+      "route": "long"
+    },
+    {
+      "window_index": 221,
+      "actual_rul": 75.0,
+      "short_rul": 47.9069938659668,
+      "long_rul": 51.23390197753906,
+      "predicted_rul": 51.060977935791016,
+      "route": "both"
+    },
+    {
+      "window_index": 222,
+      "actual_rul": 125.0,
+      "short_rul": 120.13156127929688,
+      "long_rul": 121.24732971191406,
+      "predicted_rul": 121.18933868408203,
+      "route": "both"
+    },
+    {
+      "window_index": 223,
+      "actual_rul": 125.0,
+      "short_rul": 120.34919738769531,
+      "long_rul": 120.5294418334961,
+      "predicted_rul": 120.52007293701172,
+      "route": "both"
+    },
+    {
+      "window_index": 224,
+      "actual_rul": 11.0,
+      "short_rul": 9.346585273742676,
+      "long_rul": 6.776656627655029,
+      "predicted_rul": 6.776656627655029,
+      "route": "long"
+    },
+    {
+      "window_index": 225,
+      "actual_rul": 108.0,
+      "short_rul": 83.943359375,
+      "long_rul": 86.79645538330078,
+      "predicted_rul": 86.79645538330078,
+      "route": "long"
+    },
+    {
+      "window_index": 226,
+      "actual_rul": 14.0,
+      "short_rul": 8.379688262939453,
+      "long_rul": 7.20920991897583,
+      "predicted_rul": 8.379688262939453,
+      "route": "short"
+    },
+    {
+      "window_index": 227,
+      "actual_rul": 125.0,
+      "short_rul": 85.0359115600586,
+      "long_rul": 99.08433532714844,
+      "predicted_rul": 85.0359115600586,
+      "route": "short"
+    },
+    {
+      "window_index": 228,
+      "actual_rul": 61.0,
+      "short_rul": 99.37200927734375,
+      "long_rul": 113.28298950195312,
+      "predicted_rul": 99.37200927734375,
+      "route": "short"
+    },
+    {
+      "window_index": 229,
+      "actual_rul": 85.0,
+      "short_rul": 117.71399688720703,
+      "long_rul": 118.68855285644531,
+      "predicted_rul": 118.63790130615234,
+      "route": "both"
+    },
+    {
+      "window_index": 230,
+      "actual_rul": 8.0,
+      "short_rul": 13.264198303222656,
+      "long_rul": 6.910116195678711,
+      "predicted_rul": 6.910116195678711,
+      "route": "long"
+    },
+    {
+      "window_index": 231,
+      "actual_rul": 101.0,
+      "short_rul": 69.19815826416016,
+      "long_rul": 96.87763977050781,
+      "predicted_rul": 96.87763977050781,
+      "route": "long"
+    },
+    {
+      "window_index": 232,
+      "actual_rul": 125.0,
+      "short_rul": 117.95018005371094,
+      "long_rul": 119.50730895996094,
+      "predicted_rul": 119.42637634277344,
+      "route": "both"
+    },
+    {
+      "window_index": 233,
+      "actual_rul": 89.0,
+      "short_rul": 93.4433822631836,
+      "long_rul": 102.86227416992188,
+      "predicted_rul": 93.4433822631836,
+      "route": "short"
+    },
+    {
+      "window_index": 234,
+      "actual_rul": 125.0,
+      "short_rul": 106.93268585205078,
+      "long_rul": 110.7781753540039,
+      "predicted_rul": 110.57830047607422,
+      "route": "both"
+    },
+    {
+      "window_index": 235,
+      "actual_rul": 12.0,
+      "short_rul": 12.490756034851074,
+      "long_rul": 13.331544876098633,
+      "predicted_rul": 13.331544876098633,
+      "route": "long"
+    },
+    {
+      "window_index": 236,
+      "actual_rul": 62.0,
+      "short_rul": 50.584617614746094,
+      "long_rul": 66.42311096191406,
+      "predicted_rul": 65.5998764038086,
+      "route": "both"
+    },
+    {
+      "window_index": 237,
+      "actual_rul": 125.0,
+      "short_rul": 120.2332992553711,
+      "long_rul": 120.90245819091797,
+      "predicted_rul": 120.2332992553711,
+      "route": "short"
+    },
+    {
+      "window_index": 238,
+      "actual_rul": 101.0,
+      "short_rul": 91.27049255371094,
+      "long_rul": 96.66068267822266,
+      "predicted_rul": 96.3805160522461,
+      "route": "both"
+    },
+    {
+      "window_index": 239,
+      "actual_rul": 121.0,
+      "short_rul": 101.11649322509766,
+      "long_rul": 112.52979278564453,
+      "predicted_rul": 111.93656921386719,
+      "route": "both"
+    },
+    {
+      "window_index": 240,
+      "actual_rul": 125.0,
+      "short_rul": 120.06818389892578,
+      "long_rul": 120.81793975830078,
+      "predicted_rul": 120.77897644042969,
+      "route": "both"
+    },
+    {
+      "window_index": 241,
+      "actual_rul": 17.0,
+      "short_rul": 10.9451904296875,
+      "long_rul": 11.807324409484863,
+      "predicted_rul": 11.762513160705566,
+      "route": "both"
+    },
+    {
+      "window_index": 242,
+      "actual_rul": 125.0,
+      "short_rul": 102.44835662841797,
+      "long_rul": 118.2188491821289,
+      "predicted_rul": 118.2188491821289,
+      "route": "long"
+    },
+    {
+      "window_index": 243,
+      "actual_rul": 125.0,
+      "short_rul": 97.75335693359375,
+      "long_rul": 114.77523040771484,
+      "predicted_rul": 113.89048767089844,
+      "route": "both"
+    },
+    {
+      "window_index": 244,
+      "actual_rul": 16.0,
+      "short_rul": 11.176036834716797,
+      "long_rul": 6.524970054626465,
+      "predicted_rul": 6.766719341278076,
+      "route": "both"
+    },
+    {
+      "window_index": 245,
+      "actual_rul": 125.0,
+      "short_rul": 98.18204498291016,
+      "long_rul": 119.54153442382812,
+      "predicted_rul": 98.18204498291016,
+      "route": "short"
+    },
+    {
+      "window_index": 246,
+      "actual_rul": 125.0,
+      "short_rul": 120.24577331542969,
+      "long_rul": 119.68622589111328,
+      "predicted_rul": 119.71531677246094,
+      "route": "both"
+    },
+    {
+      "window_index": 247,
+      "actual_rul": 56.0,
+      "short_rul": 66.8575210571289,
+      "long_rul": 60.852134704589844,
+      "predicted_rul": 61.16427993774414,
+      "route": "both"
+    },
+    {
+      "window_index": 248,
+      "actual_rul": 111.0,
+      "short_rul": 114.3963851928711,
+      "long_rul": 120.2308349609375,
+      "predicted_rul": 114.3963851928711,
+      "route": "short"
+    },
+    {
+      "window_index": 249,
+      "actual_rul": 23.0,
+      "short_rul": 19.05711555480957,
+      "long_rul": 10.927816390991211,
+      "predicted_rul": 10.927816390991211,
+      "route": "long"
+    },
+    {
+      "window_index": 250,
+      "actual_rul": 84.0,
+      "short_rul": 109.48017120361328,
+      "long_rul": 117.74575805664062,
+      "predicted_rul": 117.3161392211914,
+      "route": "both"
+    },
+    {
+      "window_index": 251,
+      "actual_rul": 12.0,
+      "short_rul": 9.101146697998047,
+      "long_rul": 5.253817081451416,
+      "predicted_rul": 5.253817081451416,
+      "route": "long"
+    },
+    {
+      "window_index": 252,
+      "actual_rul": 43.0,
+      "short_rul": 42.03791046142578,
+      "long_rul": 53.2344856262207,
+      "predicted_rul": 53.2344856262207,
+      "route": "long"
+    },
+    {
+      "window_index": 253,
+      "actual_rul": 48.0,
+      "short_rul": 59.2212028503418,
+      "long_rul": 48.90007019042969,
+      "predicted_rul": 48.90007019042969,
+      "route": "long"
+    },
+    {
+      "window_index": 254,
+      "actual_rul": 122.0,
+      "short_rul": 116.72908782958984,
+      "long_rul": 118.1402816772461,
+      "predicted_rul": 118.06694030761719,
+      "route": "both"
+    },
+    {
+      "window_index": 255,
+      "actual_rul": 125.0,
+      "short_rul": 87.38745880126953,
+      "long_rul": 111.1495590209961,
+      "predicted_rul": 109.91447448730469,
+      "route": "both"
+    },
+    {
+      "window_index": 256,
+      "actual_rul": 56.0,
+      "short_rul": 64.64369201660156,
+      "long_rul": 61.77680587768555,
+      "predicted_rul": 61.925819396972656,
+      "route": "both"
+    },
+    {
+      "window_index": 257,
+      "actual_rul": 125.0,
+      "short_rul": 119.21625518798828,
+      "long_rul": 117.45915222167969,
+      "predicted_rul": 117.55048370361328,
+      "route": "both"
+    },
+    {
+      "window_index": 258,
+      "actual_rul": 51.0,
+      "short_rul": 91.89842224121094,
+      "long_rul": 83.41517639160156,
+      "predicted_rul": 83.85610961914062,
+      "route": "both"
+    }
+  ],
+  "explainability": {
+    "short": {
+      "sensor_weights": [
+        0.011249198578298092,
+        0.056121859699487686,
+        0.16141188144683838,
+        0.006950583308935165,
+        0.09924973547458649,
+        0.0736023411154747,
+        0.1429121494293213,
+        0.08447699248790741,
+        0.030614107847213745,
+        0.0941273644566536,
+        0.030587133020162582,
+        0.1149895116686821,
+        0.014587395824491978,
+        0.07911978662014008
+      ],
+      "temporal_attention": [
+        0.0463680624961853,
+        0.04220851883292198,
+        0.042248424142599106,
+        0.04912150651216507,
+        0.05077054724097252,
+        0.06467095017433167,
+        0.06648927181959152,
+        0.07227899879217148,
+        0.07183291763067245,
+        0.06791087239980698,
+        0.07014362514019012,
+        0.0763658732175827,
+        0.08755847066640854,
+        0.0902513936161995,
+        0.10178052634000778
+      ]
+    },
+    "long": {
+      "sensor_weights": [
+        0.006727123167365789,
+        0.06168901175260544,
+        0.09801273792982101,
+        0.031455349177122116,
+        0.08255781978368759,
+        0.1417115479707718,
+        0.21328683197498322,
+        0.023920441046357155,
+        0.03284168615937233,
+        0.10008148103952408,
+        0.037531644105911255,
+        0.11588550359010696,
+        0.016892723739147186,
+        0.03740605339407921
+      ],
+      "temporal_attention": [
+        0.0970425009727478,
+        0.10137950628995895,
+        0.07815857976675034,
+        0.07044221460819244,
+        0.06563284248113632,
+        0.043168213218450546,
+        0.03368266299366951,
+        0.029276568442583084,
+        0.025700973346829414,
+        0.02307884767651558,
+        0.022542010992765427,
+        0.02199062518775463,
+        0.023468922823667526,
+        0.021553320810198784,
+        0.02257503755390644,
+        0.01998334564268589,
+        0.022583039477467537,
+        0.02195599488914013,
+        0.02368316985666752,
+        0.02194150537252426,
+        0.021561799570918083,
+        0.021135063841938972,
+        0.020839691162109375,
+        0.020153796300292015,
+        0.020383011549711227,
+        0.020219165831804276,
+        0.02112923376262188,
+        0.021544909104704857,
+        0.02158379927277565,
+        0.021609602496027946
+      ]
+    }
+  }
+}

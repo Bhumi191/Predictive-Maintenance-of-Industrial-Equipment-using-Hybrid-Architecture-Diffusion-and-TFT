@@ -1,0 +1,38 @@
+{
+  "dataset_id": "FD001",
+  "branch": "short",
+  "variant": "real_only",
+  "smoke": true,
+  "config": {
+    "window_length": 15,
+    "n_features": 14,
+    "hidden_size": 32,
+    "heads": 4,
+    "dropout": 0.1,
+    "rul_cap": 125.0
+  },
+  "data": {
+    "dataset_id": "FD001",
+    "branch": "short",
+    "real_train": 9707,
+    "synthetic_train": 0,
+    "train_total": 9707,
+    "val_total": 3913,
+    "window_length": 15,
+    "n_features": 14
+  },
+  "best_epoch": 1,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.03744700087890625,
+      "val_loss": 0.03468028466796875,
+      "train_mae": 20.59998369216919,
+      "val_mae": 19.390662956237794,
+      "val_rmse": 23.27830423241804,
+      "train_samples": 1280,
+      "val_samples": 1280,
+      "seconds": 5.69
+    }
+  ]
+}

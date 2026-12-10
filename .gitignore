@@ -1,0 +1,46 @@
+# macOS
+.DS_Store
+
+# Python environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Frontend dependencies and builds
+node_modules/
+dist/
+.vite/
+.next/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Automatic project backups
+.*_backups/
+*_backup.zip
+*.bak
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# IDE files
+.vscode/
+.idea/
+
+# Extra temporary files
+*.backup
+data/raw/x.txt

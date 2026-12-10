@@ -1,0 +1,82 @@
+{
+  "dataset_id": "FD002",
+  "branch": "short",
+  "variant": "augmented",
+  "smoke": false,
+  "config": {
+    "window_length": 15,
+    "n_features": 14,
+    "hidden_size": 32,
+    "heads": 4,
+    "dropout": 0.1,
+    "rul_cap": 125.0
+  },
+  "data": {
+    "dataset_id": "FD002",
+    "branch": "short",
+    "real_train": 26042,
+    "synthetic_train": 383,
+    "train_total": 26425,
+    "val_total": 9148,
+    "window_length": 15,
+    "n_features": 14
+  },
+  "best_epoch": 2,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.028921365756859035,
+      "val_loss": 0.024119219759441955,
+      "train_mae": 17.051102425422776,
+      "val_mae": 15.367246093216243,
+      "val_rmse": 19.41295466283483,
+      "train_samples": 26425,
+      "val_samples": 9148,
+      "seconds": 10.44
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.02464724794465468,
+      "val_loss": 0.021749012738440095,
+      "train_mae": 15.390062464891793,
+      "val_mae": 13.985306056347486,
+      "val_rmse": 18.434433108672653,
+      "train_samples": 26425,
+      "val_samples": 9148,
+      "seconds": 10.02
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.023970543486281932,
+      "val_loss": 0.024288791042953378,
+      "train_mae": 15.141083723373196,
+      "val_mae": 14.862144490230746,
+      "val_rmse": 19.481076973467008,
+      "train_samples": 26425,
+      "val_samples": 9148,
+      "seconds": 9.5
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.02357170336565752,
+      "val_loss": 0.021922391021688484,
+      "train_mae": 14.902574350867727,
+      "val_mae": 14.215029362460438,
+      "val_rmse": 18.507764849216194,
+      "train_samples": 26425,
+      "val_samples": 9148,
+      "seconds": 9.86
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.023049594860454114,
+      "val_loss": 0.022602396432707287,
+      "train_mae": 14.769330107689806,
+      "val_mae": 14.141295420951494,
+      "val_rmse": 18.792616748634327,
+      "train_samples": 26425,
+      "val_samples": 9148,
+      "seconds": 9.57
+    }
+  ]
+}

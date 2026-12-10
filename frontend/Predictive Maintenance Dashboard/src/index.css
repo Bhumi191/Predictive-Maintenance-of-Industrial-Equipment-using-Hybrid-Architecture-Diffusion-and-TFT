@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Inter', sans-serif;
+  --font-display: 'Inter', sans-serif;
+  --color-ink: #102a43;
+  --color-teal: #087f7a;
+  --color-mist: #f4f7f9;
+}
+
+@layer base {
+  body {
+    font-family: 'Inter', sans-serif;
+    background: #f4f7f9;
+    color: #102a43;
+  }
+  button, a, select, input {
+    outline-color: #0f8f88;
+  }
+}
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.page-enter { animation: rise .32s ease-out both; }
+.scrollbar-thin { scrollbar-width: thin; scrollbar-color: #cbd5df transparent; }

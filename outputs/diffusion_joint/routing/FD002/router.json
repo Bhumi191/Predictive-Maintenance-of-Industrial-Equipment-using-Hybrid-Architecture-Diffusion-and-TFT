@@ -1,0 +1,16 @@
+{
+    "dataset": "FD002",
+    "lo": 0.0742219090461731,
+    "hi": 0.10197640210390091,
+    "energy_floor": 0.027811823412775993,
+    "poly_deg": 2,
+    "denoise_t": 100,
+    "denoise_steps": 10,
+    "short_window": 15,
+    "long_window": 30,
+    "branches": {
+        "0": "short",
+        "1": "long",
+        "2": "both"
+    }
+}

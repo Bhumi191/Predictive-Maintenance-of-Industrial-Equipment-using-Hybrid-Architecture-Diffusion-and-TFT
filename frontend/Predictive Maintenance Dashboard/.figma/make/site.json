@@ -1,0 +1,10 @@
+{
+  "description": "Monitor industrial equipment health, explore sensor data, and visualize simulated RUL predictions to help researchers and maintenance teams prioritize service.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
